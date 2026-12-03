@@ -79,6 +79,7 @@ Encountered an issue or have a question? Open an issue on our [GitHub repository
 
 - [Fundamentals of Robotics - GitHub Repository](https://github.com/aras-labs/Fundamentals_of_Robotics)
 - For further reading, refer to [Robotics GitHub Repository](https://github.com/aras-labs/Robotics) for more resources and materials on robotics.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual guide to robotics hardware, software, models and datasets.
 
 ## 📬 Feedback
 
